@@ -1,0 +1,6 @@
+{
+  "name": "Campus Bus Live Tracker",
+  "description": "Mobile-first unified campus bus dashboard with live route feeds and real-time GPS location tracking.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
