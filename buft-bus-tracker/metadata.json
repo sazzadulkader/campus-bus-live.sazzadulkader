@@ -1,0 +1,6 @@
+{
+  "name": "BUFT Bus Tracker",
+  "description": "Real-time campus bus tracking, Dhaka-Ashulia routes, live collaborative notice board, proximity alerts, and bilingual AI academic assistant for BUFT students.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
