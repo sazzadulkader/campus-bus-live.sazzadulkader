@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#00875A"/>
+  <rect x="34" y="34" width="444" height="444" rx="88" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="6"/>
+  <!-- Orange top accent bar -->
+  <rect x="148" y="96" width="216" height="22" rx="11" fill="#EA580C"/>
+  <!-- Bus body -->
+  <rect x="128" y="132" width="256" height="224" rx="44" fill="#FFFFFF"/>
+  <!-- Windshield -->
+  <rect x="156" y="164" width="200" height="92" rx="22" fill="#005A3C"/>
+  <rect x="172" y="178" width="64" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.28"/>
+  <!-- Route strip -->
+  <rect x="184" y="274" width="144" height="20" rx="10" fill="#DC2626"/>
+  <!-- Headlights -->
+  <circle cx="176" cy="322" r="16" fill="#EA580C"/>
+  <circle cx="336" cy="322" r="16" fill="#EA580C"/>
+  <!-- Grille -->
+  <rect x="218" y="314" width="76" height="16" rx="8" fill="#CBD5E1"/>
+  <!-- Wheels -->
+  <rect x="156" y="352" width="44" height="44" rx="14" fill="#0F172A"/>
+  <rect x="312" y="352" width="44" height="44" rx="14" fill="#0F172A"/>
+  <!-- Subtle location ring under bus -->
+  <ellipse cx="256" cy="414" rx="110" ry="14" fill="#000000" fill-opacity="0.18"/>
+</svg>
